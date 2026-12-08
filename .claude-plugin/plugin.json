@@ -1,7 +1,7 @@
 {
   "name": "evaboot-plugin",
-  "version": "1.3.0",
-  "description": "Build Sales Navigator searches, export leads, find and verify emails through Evaboot's hosted MCP server, and use five skills to define your ICP, build a weekly lead pipeline, qualify leads, read buying signals and draft first messages.",
+  "version": "1.4.0",
+  "description": "Build Sales Navigator searches, export leads, find and verify emails through Evaboot's hosted MCP server, and use six skills to define your ICP, build a weekly lead pipeline, qualify leads, read buying signals and draft first messages, including from each lead's live signals.",
   "author": { "name": "Evaboot", "url": "https://evaboot.com" },
   "homepage": "https://evaboot.com/mcp",
   "repository": "https://github.com/evaboot-labs/evaboot-plugin",
